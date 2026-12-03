@@ -1,8 +1,8 @@
 {
-  "versionCode": 238,
-  "versionName": "1.1.2-beta.238",
+  "versionCode": 242,
+  "versionName": "1.1.2-beta.242",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "c8539b7425e5337c5749ea787373f0934bec7787b0e02de1996f8039e6b56398",
+  "sha256": "d39f071dc5b3dfcf4137891c8854f9316454fcad63a9856992b209fbff17434f",
   "sizeBytes": 73859629,
   "mandatory": false,
   "changelog": [
