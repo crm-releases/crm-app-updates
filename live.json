@@ -1,16 +1,13 @@
 {
-  "versionCode": 237,
-  "versionName": "1.1.1",
+  "versionCode": 242,
+  "versionName": "1.1.2",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "df1639bb35d0c35855040329a8bec208d9d358656853f16242d45c190ef45438",
-  "sizeBytes": 73603109,
+  "sha256": "b2b1e4f097f71530e79d4307775421ad3aa129d224c5adb2bf78b62fb458b7d9",
+  "sizeBytes": 73881709,
   "mandatory": false,
   "changelog": [
-    "API keys: see how many calls each key makes, day by day",
-    "Channel wallet: a balance per number, move money between COIN and your numbers",
-    "Free service messages: see how many of the 1,000 free messages each number used",
-    "Contacts: segments, add contacts to a segment, import contacts",
-    "Campaigns: Send Test now sends your template to the number you type",
+    "WhatsApp Forms: Time Picker and Date & Time fields",
+    "WhatsApp Forms: search, filter and export answers",
     "Small fixes and improvements"
   ]
 }
