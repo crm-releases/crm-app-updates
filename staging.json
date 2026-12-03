@@ -1,16 +1,13 @@
 {
-  "versionCode": 237,
-  "versionName": "1.1.1-beta.237",
+  "versionCode": 238,
+  "versionName": "1.1.2-beta.238",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "2464bd7ac3f8f7659f9a9eb3c7138366c0b1bc41ec9b80be68d6fd7fa06491f4",
-  "sizeBytes": 73581033,
+  "sha256": "c8539b7425e5337c5749ea787373f0934bec7787b0e02de1996f8039e6b56398",
+  "sizeBytes": 73859629,
   "mandatory": false,
   "changelog": [
-    "API keys: see how many calls each key makes, day by day",
-    "Channel wallet: a balance per number, move money between COIN and your numbers",
-    "Free service messages: see how many of the 1,000 free messages each number used",
-    "Contacts: segments, add contacts to a segment, import contacts",
-    "Campaigns: Send Test now sends your template to the number you type",
+    "WhatsApp Forms: Time Picker and Date & Time fields",
+    "WhatsApp Forms: search, filter and export answers",
     "Small fixes and improvements"
   ]
 }
