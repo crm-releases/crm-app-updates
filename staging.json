@@ -1,12 +1,16 @@
 {
-  "versionCode": 213,
-  "versionName": "1.1.1-beta.213",
+  "versionCode": 234,
+  "versionName": "1.1.1-beta.234",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "c00b2f2013999785466e75ae351817f7ae7dc5400e41579afa74f7e63922c572",
-  "sizeBytes": 72188389,
+  "sha256": "d051c00d2f4db79e7b8dfccb38bba04279b1c298e7824a86a84b899874446699",
+  "sizeBytes": 73581029,
   "mandatory": false,
   "changelog": [
     "API keys: see how many calls each key makes, day by day",
+    "Channel wallet: a balance per number, move money between COIN and your numbers",
+    "Free service messages: see how many of the 1,000 free messages each number used",
+    "Contacts: segments, add contacts to a segment, import contacts",
+    "Campaigns: Send Test now sends your template to the number you type",
     "Small fixes and improvements"
   ]
 }
