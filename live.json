@@ -1,11 +1,16 @@
 {
-  "versionCode": 212,
-  "versionName": "1.1.0",
+  "versionCode": 237,
+  "versionName": "1.1.1",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "b14afa0da3b1dbed3f6fde4f7b6fedb62a3a2ab1fc5a84f3bd8d11ab7fe869d9",
-  "sizeBytes": 72194085,
+  "sha256": "df1639bb35d0c35855040329a8bec208d9d358656853f16242d45c190ef45438",
+  "sizeBytes": 73603109,
   "mandatory": false,
   "changelog": [
+    "API keys: see how many calls each key makes, day by day",
+    "Channel wallet: a balance per number, move money between COIN and your numbers",
+    "Free service messages: see how many of the 1,000 free messages each number used",
+    "Contacts: segments, add contacts to a segment, import contacts",
+    "Campaigns: Send Test now sends your template to the number you type",
     "Small fixes and improvements"
   ]
 }
