@@ -1,13 +1,13 @@
 {
-  "versionCode": 242,
-  "versionName": "1.1.2-beta.242",
+  "versionCode": 246,
+  "versionName": "1.1.3-beta.246",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "d39f071dc5b3dfcf4137891c8854f9316454fcad63a9856992b209fbff17434f",
-  "sizeBytes": 73859629,
+  "sha256": "edcafc63090e77f910d3f3fe322472d73146f31a84eb20c107c675b1c7fdca36",
+  "sizeBytes": 73957933,
   "mandatory": false,
   "changelog": [
-    "WhatsApp Forms: Time Picker and Date & Time fields",
-    "WhatsApp Forms: search, filter and export answers",
+    "Templates: see when WhatsApp changes a template's category",
+    "Templates: request a category review and mark it as in review",
     "Small fixes and improvements"
   ]
 }
