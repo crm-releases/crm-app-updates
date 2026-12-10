@@ -1,13 +1,14 @@
 {
-  "versionCode": 259,
-  "versionName": "1.1.4",
+  "versionCode": 263,
+  "versionName": "1.1.5",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "0d8f6ff75b1474d831308e1ad04b0e0b153499523a1adc7b722a2e9391bdf458",
-  "sizeBytes": 74586269,
+  "sha256": "6dd267cc8e1d5c48c8f6a9adf9c3ce5e7bbd800ffa3427a302948a239b02c529",
+  "sizeBytes": 74619037,
   "mandatory": false,
   "changelog": [
-    "Live Chat: see which team member sent each reply",
-    "Live Chat: Assigned to lines, Available / Away switch, view-only access",
+    "Team: a role change shows at once, no need to sign out",
+    "Team: Bulk Campaign, Chatbot, AI Agent and Billing open by the role ticks",
+    "Live Chat: view-only access now means view only",
     "Small fixes and improvements"
   ]
 }
