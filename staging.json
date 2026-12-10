@@ -1,13 +1,14 @@
 {
-  "versionCode": 259,
-  "versionName": "1.1.4-beta.259",
+  "versionCode": 262,
+  "versionName": "1.1.5-beta.262",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "a25c3f915bb49f329f5e5dde5fe9f1ad9784965945bfc0185833c8aeb3ecf51e",
-  "sizeBytes": 74564193,
+  "sha256": "64714387a5d043ed646bdb9dc6d9a7e221c130bf1fe03f5573b9f5d83d04cfe2",
+  "sizeBytes": 74596957,
   "mandatory": false,
   "changelog": [
-    "Live Chat: see which team member sent each reply",
-    "Live Chat: Assigned to lines, Available / Away switch, view-only access",
+    "Team: a role change shows at once, no need to sign out",
+    "Team: Bulk Campaign, Chatbot, AI Agent and Billing open by the role ticks",
+    "Live Chat: view-only access now means view only",
     "Small fixes and improvements"
   ]
 }
