@@ -1,0 +1,14 @@
+{
+  "versionCode": 266,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live2/live2.apk",
+  "sha256": "01212bebb7b26398b3ddafb7d1aa9634c71e2d72847cc7cf12392abcf3e95cdf",
+  "sizeBytes": 74618089,
+  "mandatory": false,
+  "changelog": [
+    "Team: a role change shows at once, no need to sign out",
+    "Team: Bulk Campaign, Chatbot, AI Agent and Billing open by the role ticks",
+    "Live Chat: view-only access now means view only",
+    "Small fixes and improvements"
+  ]
+}
