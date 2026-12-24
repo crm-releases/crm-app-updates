@@ -1,9 +1,9 @@
 {
-  "versionCode": 272,
-  "versionName": "1.1.6-beta.272",
+  "versionCode": 273,
+  "versionName": "1.1.6-beta.273",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "398925d312bcaabae16245b41c8f43ba8a71212d7ee880bcde9f03b71285cf7b",
-  "sizeBytes": 75777121,
+  "sha256": "3225514c3ff1a0812f8718febea6b2a39d7cd513308dca21a23c51a004ece64a",
+  "sizeBytes": 69436513,
   "mandatory": false,
   "changelog": [
     "Wallets: buy balance by UPI or bank transfer, see your payments and invoices",
