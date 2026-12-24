@@ -1,14 +1,16 @@
 {
-  "versionCode": 266,
-  "versionName": "1.1.6-beta.266",
+  "versionCode": 271,
+  "versionName": "1.1.6-beta.271",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "49abeafa47057afda125f64d980c959d7899a861fc6d72092f3482c1867a5b39",
-  "sizeBytes": 74596613,
+  "sha256": "d5cfaecb52d43541742e8a20ed48b778f426f19b36af69113ebeebb2f262c0cb",
+  "sizeBytes": 75711585,
   "mandatory": false,
   "changelog": [
-    "Team: a role change shows at once, no need to sign out",
-    "Team: Bulk Campaign, Chatbot, AI Agent and Billing open by the role ticks",
-    "Live Chat: view-only access now means view only",
-    "Small fixes and improvements"
+    "Wallets: buy balance by UPI or bank transfer, see your payments and invoices",
+    "Billing profile for your invoices, and mobile number verification",
+    "Campaigns: duplicate and invalid numbers are shown before you send",
+    "Campaigns: see why WhatsApp stopped a campaign and what a full send costs",
+    "Message info: what a message cost and when a charge came back",
+    "Template lists show the type of every template"
   ]
 }
