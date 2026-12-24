@@ -1,14 +1,16 @@
 {
-  "versionCode": 263,
-  "versionName": "1.1.5",
+  "versionCode": 276,
+  "versionName": "1.1.6",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "6dd267cc8e1d5c48c8f6a9adf9c3ce5e7bbd800ffa3427a302948a239b02c529",
-  "sizeBytes": 74619037,
+  "sha256": "78bb4f29f56a24401fee16d6d98a2db0081b24351c0b3973ae0e6072fc932ae5",
+  "sizeBytes": 69458589,
   "mandatory": false,
   "changelog": [
-    "Team: a role change shows at once, no need to sign out",
-    "Team: Bulk Campaign, Chatbot, AI Agent and Billing open by the role ticks",
-    "Live Chat: view-only access now means view only",
-    "Small fixes and improvements"
+    "Wallets: buy balance by UPI or bank transfer, see your payments and invoices",
+    "Billing profile for your invoices, and mobile number verification",
+    "Campaigns: duplicate and invalid numbers are shown before you send",
+    "Campaigns: see why WhatsApp stopped a campaign and what a full send costs",
+    "Message info: what a message cost and when a charge came back",
+    "Template lists show the type of every template"
   ]
 }
