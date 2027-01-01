@@ -1,16 +1,11 @@
 {
-  "versionCode": 282,
-  "versionName": "1.1.7",
+  "versionCode": 285,
+  "versionName": "1.1.8",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "d3370d564fb0a0339e204f146dae7e0476c9ea021ad32efd0102cd19f93b7d11",
+  "sha256": "416dfa7899e3e407fa8931d570be88d6269f0e02e35ec97c0d396449833bec8f",
   "sizeBytes": 70114081,
   "mandatory": false,
   "changelog": [
-    "Campaigns: edit a saved campaign in the app, with all its details",
-    "Profile photo: any photo fits, zoom and move it before you save",
-    "Templates: a copy gets a short name with a number",
-    "Plans: see what is in your plan; chats go on when the contact limit is reached",
-    "Dates are shown day first everywhere",
-    "Help: a new Tutorial button opens videos and guides"
+    "Campaigns: the list now shows the same Sent, Delivered, Read and Failed figures as the report"
   ]
 }
