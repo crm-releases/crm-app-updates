@@ -1,16 +1,16 @@
 {
-  "versionCode": 276,
-  "versionName": "1.1.6",
+  "versionCode": 282,
+  "versionName": "1.1.7",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live/live.apk",
-  "sha256": "78bb4f29f56a24401fee16d6d98a2db0081b24351c0b3973ae0e6072fc932ae5",
-  "sizeBytes": 69458589,
+  "sha256": "d3370d564fb0a0339e204f146dae7e0476c9ea021ad32efd0102cd19f93b7d11",
+  "sizeBytes": 70114081,
   "mandatory": false,
   "changelog": [
-    "Wallets: buy balance by UPI or bank transfer, see your payments and invoices",
-    "Billing profile for your invoices, and mobile number verification",
-    "Campaigns: duplicate and invalid numbers are shown before you send",
-    "Campaigns: see why WhatsApp stopped a campaign and what a full send costs",
-    "Message info: what a message cost and when a charge came back",
-    "Template lists show the type of every template"
+    "Campaigns: edit a saved campaign in the app, with all its details",
+    "Profile photo: any photo fits, zoom and move it before you save",
+    "Templates: a copy gets a short name with a number",
+    "Plans: see what is in your plan; chats go on when the contact limit is reached",
+    "Dates are shown day first everywhere",
+    "Help: a new Tutorial button opens videos and guides"
   ]
 }
