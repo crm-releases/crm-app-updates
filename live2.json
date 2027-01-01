@@ -1,16 +1,11 @@
 {
-  "versionCode": 282,
-  "versionName": "1.1.7",
+  "versionCode": 285,
+  "versionName": "1.1.8",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/live2/live2.apk",
-  "sha256": "66582492f220e06da37e4f75d5e719001b0f9503f3d1b5b2a65a1ddc10f9397d",
-  "sizeBytes": 70097093,
+  "sha256": "ce0a5fed93a32566255c447a0975a4d5a060b9eb25aacab84a6972b042330801",
+  "sizeBytes": 70113477,
   "mandatory": false,
   "changelog": [
-    "Campaigns: edit a saved campaign in the app, with all its details",
-    "Profile photo: any photo fits, zoom and move it before you save",
-    "Templates: a copy gets a short name with a number",
-    "Plans: see what is in your plan; chats go on when the contact limit is reached",
-    "Dates are shown day first everywhere",
-    "Help: a new Tutorial button opens videos and guides"
+    "Campaigns: the list now shows the same Sent, Delivered, Read and Failed figures as the report"
   ]
 }
