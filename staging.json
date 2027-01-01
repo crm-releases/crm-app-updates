@@ -1,9 +1,9 @@
 {
-  "versionCode": 279,
-  "versionName": "1.1.7-beta.279",
+  "versionCode": 282,
+  "versionName": "1.1.7-beta.282",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "53d95243a2944b05dfe1422aa12f66bccd1922ebcb9be5536ea94a6bbae7fb38",
-  "sizeBytes": 70092005,
+  "sha256": "ade6afb2e5e05bc19a173f8d886f7524fe6427ddf8259971376d4cb0d40f4cd6",
+  "sizeBytes": 70092001,
   "mandatory": false,
   "changelog": [
     "Campaigns: edit a saved campaign in the app, with all its details",
