@@ -1,16 +1,11 @@
 {
-  "versionCode": 282,
-  "versionName": "1.1.7-beta.282",
+  "versionCode": 281,
+  "versionName": "1.1.8-beta.281",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "ade6afb2e5e05bc19a173f8d886f7524fe6427ddf8259971376d4cb0d40f4cd6",
+  "sha256": "6a5264ab1adbffc54467149c3129ce870354027494823d32e8636f9df6de2132",
   "sizeBytes": 70092001,
   "mandatory": false,
   "changelog": [
-    "Campaigns: edit a saved campaign in the app, with all its details",
-    "Profile photo: any photo fits, zoom and move it before you save",
-    "Templates: a copy gets a short name with a number",
-    "Plans: see what is in your plan; chats go on when the contact limit is reached",
-    "Dates are shown day first everywhere",
-    "Help: a new Tutorial button opens videos and guides"
+    "Campaigns: the list now shows the same Sent, Delivered, Read and Failed figures as the report"
   ]
 }
