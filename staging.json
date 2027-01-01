@@ -1,16 +1,16 @@
 {
-  "versionCode": 276,
-  "versionName": "1.1.6-beta.276",
+  "versionCode": 279,
+  "versionName": "1.1.7-beta.279",
   "apkUrl": "https://github.com/crm-releases/crm-app-updates/releases/download/staging/staging.apk",
-  "sha256": "1625fcaa64ed144899ea851fa7766920282357ea6dd259a6660f75a95535a2c6",
-  "sizeBytes": 69436513,
+  "sha256": "53d95243a2944b05dfe1422aa12f66bccd1922ebcb9be5536ea94a6bbae7fb38",
+  "sizeBytes": 70092005,
   "mandatory": false,
   "changelog": [
-    "Wallets: buy balance by UPI or bank transfer, see your payments and invoices",
-    "Billing profile for your invoices, and mobile number verification",
-    "Campaigns: duplicate and invalid numbers are shown before you send",
-    "Campaigns: see why WhatsApp stopped a campaign and what a full send costs",
-    "Message info: what a message cost and when a charge came back",
-    "Template lists show the type of every template"
+    "Campaigns: edit a saved campaign in the app, with all its details",
+    "Profile photo: any photo fits, zoom and move it before you save",
+    "Templates: a copy gets a short name with a number",
+    "Plans: see what is in your plan; chats go on when the contact limit is reached",
+    "Dates are shown day first everywhere",
+    "Help: a new Tutorial button opens videos and guides"
   ]
 }
